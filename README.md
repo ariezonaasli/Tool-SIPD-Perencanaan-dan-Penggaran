@@ -4,7 +4,7 @@
 ### Pemeriksa Sumber Dana, Indikator, dan Rekening
 
 **Ekstensi browser untuk operator SKPD pada SIPD versi 2**  
-Merapikan data sebelum pagu dikunci · Dikembangkan oleh **BPKAD Kabupaten Blitar**
+Merapikan data sebelum pagu dikunci 
 
 ---
 
@@ -85,14 +85,7 @@ Tombol **Unduh hasil lengkap (Excel)** menghasilkan `CEK_SKPD_<kode>_<waktu>.xls
 - Klik tombol "SIPD v2 SKPD" di kanan bawah halaman
 ```
 
-### 3. Aktifkan Lisensi
-```
-- Panel menampilkan NIP akun yang login
-- Kirim NIP itu ke pemilik tool, tempel kunci yang diterima
-- Klik "Aktifkan lisensi"
-```
-
-### 4. Periksa & Unduh
+### 3. Periksa & Unduh
 ```
 - Pilih sumber (Penganggaran / Renja) dan SKPD
 - Klik "CEK sekarang"
@@ -121,19 +114,8 @@ sipd-v2-skpd/
 └── lib/              # jszip dan xlsx untuk membuat berkas Excel
 ```
 
----
-
-## 🔐 Lisensi & Hak Akses
-
-```
-Skema      : 1 pengguna = 1 lisensi
-Pengikat   : NIP akun SIPD yang login
-Penerbit   : Pemilik tool (kunci bertanda tangan digital)
-Pemeriksaan: Lokal di browser, tanpa server
-```
-
 - Kunci lisensi hanya berlaku untuk **NIP yang tertulis di dalamnya**; login dengan NIP lain meminta kunci lain.
-- Alat penerbit kunci dan kunci privat pemilik **tidak termasuk** dalam repositori ini.
+- Kunci lisensi bida diminta pengembang tanpa bayaran (GRATIS)
 
 > ⚠️ Ide, rancangan, dan kode tool ini adalah **hak cipta pembuatnya**.  
 > Penyalinan, penyebaran, atau penggunaan tanpa lisensi dilarang.
@@ -150,7 +132,7 @@ Pemeriksaan: Lokal di browser, tanpa server
 
 ## 👨‍💻 Pengembang
 
-**Badan Pengelolaan Keuangan dan Aset Daerah (BPKAD)**  
+**Anggaran - Badan Pengelolaan Keuangan dan Aset Daerah (BPKAD)**  
 Kabupaten Blitar, Jawa Timur
 
 ---
