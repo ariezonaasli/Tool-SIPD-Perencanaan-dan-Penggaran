@@ -1,0 +1,31 @@
+SIPD v2 SKPD
+=============================================================
+Yang diperiksa untuk SATU SKPD beserta unit-unitnya:
+ A. Sumber dana: pagu sub kegiatan, jumlah pagu sumber dana, dan total rincian per sumber dana,
+    dilaporkan per program > kegiatan > sub kegiatan > sumber dana. Termasuk rincian yang memakai sumber dana
+    yang tidak terdaftar pada sub kegiatannya.
+ B. Batasan Pagu Indikatif: total pagu SKPD dan total per sumber dana dicocokkan dengan batasan di SIPD.
+ C. Indikator yang belum diisi: capaian program, hasil dan keluaran kegiatan, indikator sub kegiatan.
+ D. Rekening belanja (rincian) bernilai 0, dan sub kegiatan berpagu yang belum punya rincian.
+
+PASANG
+1. Buka chrome://extensions, aktifkan Mode pengembang.
+2. Klik "Muat yang belum dikemas" lalu pilih folder sipd-v2-skpd ini.
+
+CARA PEMAKAIAN
+1. Login SIPD, masuk ke modul Penganggaran (Perencanaan Penganggaran).
+2. Klik tombol hijau "SIPD v2 SKPD" di kanan bawah halaman.
+3. Pilih SKPD, klik "CEK sekarang", tunggu sampai SELESAI.
+4. Baca ringkasan di layar, lalu klik "Unduh hasil lengkap (Excel)".
+
+ISI EXCEL
+ RINGKASAN, ATURAN, REKAP_SUB_KEGIATAN (satu baris per sub kegiatan + total), SUMBER_DANA (per program/kegiatan/sub kegiatan/sumber dana), REKAP_KEGIATAN, REKAP_PROGRAM,
+ BATASAN_PAGU (kroscek ke Batasan Pagu Indikatif), INDIKATOR_KOSONG, REKENING_NOL, TEMUAN.
+
+CATATAN
+- Tingkat MERAH = kemungkinan besar salah; KUNING = perlu dicek (mis. sisa pagu belum teralokasi).
+- Sumber dana yang masih kosong di Batasan Pagu Indikatif (belum terpakai) dilaporkan sebagai KUNING.
+- Mode: pilih sumber di bagian atas jendela. "Penganggaran (RKA/APBD)" atau "Renja (Perencanaan > Renja/RKPD)". Otomatis terpilih sesuai halaman yang dibuka.
+- Mode Renja memakai endpoint yang sama dengan tambahan ?tahap=renja (pola yang sudah terbukti untuk rincian). Untuk data kinerja, sumber dana,
+  dan Batasan Pagu pada Renja BELUM terbukti; bila ada yang gagal dibaca, hasilnya memberi catatan GAGAL DIBACA dan pemeriksaan lain tetap jalan.
+

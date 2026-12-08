@@ -1,0 +1,14 @@
+{
+	"manifest_version": 3,
+	"name": "SIPD v2 SKPD",
+	"description": "Pemeriksa untuk operator SKPD di SIPD versi 2: kesesuaian sumber dana (per program, kegiatan, sub kegiatan), indikator yang belum diisi, rekening belanja bernilai nol, dan pencocokan dengan Batasan Pagu Indikatif. Hanya membaca; tidak menulis ke SIPD dan tidak mengirim data ke luar.",
+	"version": "0.4.0",
+	"content_scripts": [
+		{
+			"matches": ["https://sipd.kemendagri.go.id/*"],
+			"js": ["boot.js", "lib/jszip.js", "lib/xlsx.js", "v2_api.js", "v2_export.js", "v2_valid.js", "lisensi.js", "skpd_cek.js", "skpd_ui.js"],
+			"run_at": "document_start",
+			"world": "MAIN"
+		}
+	]
+}
