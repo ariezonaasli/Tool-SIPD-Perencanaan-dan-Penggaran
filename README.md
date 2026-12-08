@@ -17,6 +17,8 @@ Merapikan data sebelum pagu dikunci
 </div>
 
 ---
+<img src="https://github.com/ariezonaasli/Tool-SIPD-Perencanaan-dan-Penggaran/blob/main/tools 1.jpg" width="800"/>
+---
 
 ## 📋 Deskripsi
 
@@ -41,6 +43,8 @@ Tool ini dibuat karena SIPD belum punya kontrol bagi operator SKPD untuk mencoco
 
 Setiap temuan diberi tingkat **🔴 MERAH** (harus diperbaiki) atau **🟡 KUNING** (perlu dicek).
 
+---
+<img src="https://github.com/ariezonaasli/Tool-SIPD-Perencanaan-dan-Penggaran/blob/main/tools 2.jpg" width="800"/>
 ---
 
 ## 🗂️ Sumber Data & Tahap
