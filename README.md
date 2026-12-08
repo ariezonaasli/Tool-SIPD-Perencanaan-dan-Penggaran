@@ -99,9 +99,7 @@ Tombol **Unduh hasil lengkap (Excel)** menghasilkan `CEK_SKPD_<kode>_<waktu>.xls
 > ℹ️ Setelah memperbarui berkas, **muat ulang ekstensi** di halaman ekstensi lalu segarkan halaman SIPD. Perubahan `manifest.json` hanya terbaca setelah ekstensi dimuat ulang.
 
 Panduan singkat: [CARA_PAKAI.txt](CARA_PAKAI.txt)
-
 ---
-
 ## 📁 Struktur File
 
 ```
