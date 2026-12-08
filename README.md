@@ -119,7 +119,7 @@ sipd-v2-skpd/
 ```
 
 - Kunci lisensi hanya berlaku untuk **NIP yang tertulis di dalamnya**; login dengan NIP lain meminta kunci lain.
-- Kunci lisensi bida diminta pengembang tanpa bayaran (GRATIS)
+- Kunci lisensi bisa diminta pengembang tanpa bayaran (GRATIS)
 
 > ⚠️ Ide, rancangan, dan kode tool ini adalah **hak cipta pembuatnya**.  
 > Penyalinan, penyebaran, atau penggunaan tanpa lisensi dilarang.
